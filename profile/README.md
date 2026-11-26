@@ -1,30 +1,98 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/logo.png" width="120" height="120" alt="The Rust Anything crab">
+  <a href="https://rustanything.ai/">
+    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/logo.png" width="140" height="140" alt="The Rust Anything crab">
+  </a>
 </p>
 
 <h1 align="center">Rust Anything</h1>
 
-<p align="center"><b>Rewrite your app in Rust. Prove it behaves the same.</b></p>
+<p align="center">
+<a href="https://crates.io/crates/rust-anything"><img src="https://img.shields.io/crates/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=crates.io" alt="crates.io version"></a>
+<a href="https://www.npmjs.com/package/rust-anything"><img src="https://img.shields.io/npm/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=npm" alt="npm version"></a>
+<a href="https://github.com/erkamyaman/rust-anything/stargazers"><img src="https://img.shields.io/github/stars/erkamyaman/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=stars" alt="GitHub stars"></a>
+<a href="https://discord.gg/FXhUEA8eBR"><img src="https://img.shields.io/badge/discord-join-111111?style=flat&colorA=111111&colorB=b34a1a" alt="Discord"></a>
+<a href="https://github.com/erkamyaman/rust-anything#license"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-111111?style=flat&colorA=111111&colorB=b34a1a" alt="MIT or Apache-2.0 license"></a>
+</p>
 
-Rust Anything records what your code does, then your coding agent writes the Rust one piece at a time, and every piece is checked against that recording before it ships. It works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+<p align="center">
+Rewrite your app in Rust, and prove it still behaves the same.
+</p>
 
-- **Prettier:** 19x faster in Rust, with the same output byte for byte
-- **json-server:** 74 MB to 3.5 MB of idle memory as one Rust binary
+<p align="center">
+<b>Documentation:</b> <a href="https://rustanything.ai/">https://rustanything.ai/</a><br>
+<b>Code:</b> <a href="https://github.com/erkamyaman/rust-anything">erkamyaman/rust-anything</a>
+</p>
 
-### Get started
+<p align="center"><a href="https://github.com/erkamyaman/rust-anything/blob/main/docs/translations.md">🌐 Other languages</a></p>
 
-```sh
-npm install -g rust-anything   # or: cargo install rust-anything
-rust-anything setup            # adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode
+<p align="center">
+<a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/daily?language=Rust" alt="erkamyaman/rust-anything: #1 Rust repository of the day on Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/weekly?language=Rust" alt="erkamyaman/rust-anything: #1 Rust repository of the week on Trendshift" width="250" height="55"/></a>
+</p>
+
+## Quick start
+
+Paste this into your coding agent:
+
+```text
+Install Rust Anything with npm i -g rust-anything, then run rust-anything setup. Run rust-anything go -- <slow command of this app> and finish the port until rust-anything gate passes.
 ```
 
-### Links
+Or install it yourself:
 
-- **Code:** [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
-- **Docs:** [rustanything.ai](https://rustanything.ai)
-- **Community:** [Discord](https://discord.gg/FXhUEA8eBR) and [Discussions](https://github.com/erkamyaman/rust-anything/discussions)
-- **Contribute:** [good first issues](https://github.com/erkamyaman/rust-anything/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
-- **Follow:** [X](https://x.com/RustAnything) and [LinkedIn](https://www.linkedin.com/company/rust-anything/)
-- **Support:** [GitHub Sponsors](https://github.com/sponsors/erkamyaman)
+```sh
+cargo install rust-anything   # or: npm install -g rust-anything
+rust-anything setup           # adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode
+```
 
-Free and open source, MIT OR Apache-2.0. Made in Türkiye 🇹🇷 by [erKam Yaman](https://github.com/erkamyaman).
+> [!TIP]
+> **Agents:** read [rustanything.ai/llms.txt](https://rustanything.ai/llms.txt) for the install steps, every command and the porting workflow.
+
+## Sponsors
+
+<p align="center">
+  Made in Türkiye 🇹🇷 by <a href="https://github.com/erkamyaman">erKam Yaman</a><br>
+  Rust Anything is free and open source. If it helps your work, sponsoring keeps it going.
+</p>
+
+<p align="center"><sub>Your safety comes first: sponsors get a logo and a link here, nothing more. No paid recommendations and no setup guides for third-party AI API resellers, so nothing here steers your code, keys or data somewhere you didn't choose.</sub></p>
+
+<p align="center">
+  <a href="https://coderabbit.link/er-kam">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/company-dark.svg">
+      <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/company-light.svg" width="800" alt="Company sponsor: CodeRabbit">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.atakdomain.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/domain-dark.svg">
+      <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/domain-light.svg" width="800" alt="Domain sponsor: Atak Domain">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/erkamyaman">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/sponsors-dark.svg">
+      <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/sponsors/sponsors-light.svg" width="800" alt="Sponsors: Santosh Yadav, Hakan Soytürk, Ali Yilmaz, Ashley Hunter, Fatih Uzuntaş, bugrcvi">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/erkamyaman"><img src="https://img.shields.io/badge/Become_a_sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a sponsor"></a>
+  <a href="https://buymeacoffee.com/erkamyaman"><img src="https://img.shields.io/badge/Buy_me_a_coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+</p>
+
+<p align="center">Sponsoring as a company, or anything else? <a href="mailto:hello@rustanything.ai">hello@rustanything.ai</a></p>
+
+## License
+
+Licensed under either of [MIT](https://github.com/erkamyaman/rust-anything/blob/main/LICENSE-MIT) or [Apache-2.0](https://github.com/erkamyaman/rust-anything/blob/main/LICENSE-APACHE), at your option. © [Erkam Yaman](https://github.com/erkamyaman). Ports and generated code in your repository are yours.
+
+Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in rust-anything, as defined in the Apache-2.0 license, is dual licensed as above, without any additional terms or conditions.
